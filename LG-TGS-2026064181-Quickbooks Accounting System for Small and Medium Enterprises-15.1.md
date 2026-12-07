@@ -1,7 +1,7 @@
 # Quickbooks Accounting System for Small and Medium Enterprises — Learner Guide
 
-**Course code:** TGS-2020505113  
-**Version:** 15.0 · 15 August 2026
+**Course code:** TGS-2026064181  
+**Version:** 15.1 · 7 December 2026
 
 ## How to use this guide
 

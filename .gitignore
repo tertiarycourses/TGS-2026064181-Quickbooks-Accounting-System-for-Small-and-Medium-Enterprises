@@ -20,3 +20,9 @@ __pycache__/
 **/FG-*
 **/Assessment_Plan_*
 **/AP-*
+
+# superseded versions: only the current version is published
+archive/
+# Finder/iCloud conflict copies
+* [2-9].*
+* [2-9]

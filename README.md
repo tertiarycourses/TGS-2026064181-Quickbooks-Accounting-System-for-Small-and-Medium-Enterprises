@@ -4,11 +4,11 @@ Set up, run and report on an SME's books in QuickBooks Online, from company setu
 
 | Course detail | Information |
 |---|---|
-| Course code | `TGS-2026064181` (the v15 courseware files are still labelled with the previous code, TGS-2020505113) |
+| Course code | `TGS-2026064181` (renewed; re-coded in v15.1, previously TGS-2020505113) |
 | Programme | WSQ |
 | TSC | Accounting and Tax Systems (`ACC-ICT-4001-1.1`) |
 | Duration | 1 day / 8 hours |
-| Current courseware | v15 |
+| Current courseware | v15.1 |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/casl-quickbooks-accounting-system-for-small-and-medium-enterprises.html) |
 | Funding | Up to 70% course-fee funding for eligible learners (SME employees or the Mid-Career Enhanced Subsidy; up to 50% baseline). Eligibility, attendance, assessment and funding-validity terms apply. |
 
@@ -51,9 +51,9 @@ Ten progressive QuickBooks SME activities with realistic CSV/XLSX mock data. See
 
 | Item | Files |
 |---|---|
-| Trainer slide deck (v15) | [PPTX](<courseware/WSQ - Master Trainer Slides - Quickbooks Accounting System for Small and Medium Enterprises - v15.pptx>) · [PDF](<courseware/WSQ - Master Trainer Slides - Quickbooks Accounting System for Small and Medium Enterprises - v15.pdf>) |
-| Learner Guide | [DOCX](<courseware/LG-TGS-2020505113-Quickbooks Accounting System for Small and Medium Enterprises-15.0.docx>) · [PDF](<courseware/LG-TGS-2020505113-Quickbooks Accounting System for Small and Medium Enterprises-15.0.pdf>) · [Markdown](<LG-TGS-2020505113-Quickbooks Accounting System for Small and Medium Enterprises-15.0.md>) |
-| Lesson Plan | [DOCX](<courseware/LP-TGS-2020505113-Quickbooks Accounting System for Small and Medium Enterprises-15.0.docx>) · [PDF](<courseware/LP-TGS-2020505113-Quickbooks Accounting System for Small and Medium Enterprises-15.0.pdf>) |
+| Trainer slide deck (v15.1) | [PPTX](<courseware/WSQ - Master Trainer Slides - Quickbooks Accounting System for Small and Medium Enterprises - v15.1.pptx>) · [PDF](<courseware/WSQ - Master Trainer Slides - Quickbooks Accounting System for Small and Medium Enterprises - v15.1.pdf>) |
+| Learner Guide | [DOCX](<courseware/LG-TGS-2026064181-Quickbooks Accounting System for Small and Medium Enterprises-15.1.docx>) · [PDF](<courseware/LG-TGS-2026064181-Quickbooks Accounting System for Small and Medium Enterprises-15.1.pdf>) · [Markdown](<LG-TGS-2026064181-Quickbooks Accounting System for Small and Medium Enterprises-15.1.md>) |
+| Lesson Plan | [DOCX](<courseware/LP-TGS-2026064181-Quickbooks Accounting System for Small and Medium Enterprises-15.1.docx>) · [PDF](<courseware/LP-TGS-2026064181-Quickbooks Accounting System for Small and Medium Enterprises-15.1.pdf>) |
 
 The deck includes the "Login to LMS and Download Course Material" slide showing the current [LMS-TMS](https://lms-tms.tertiaryinfotech.com) sign-in page.
 
